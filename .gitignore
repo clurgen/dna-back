@@ -1,0 +1,47 @@
+# Dépendances / builds
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Logs / temp
+logs/
+*.log
+tmp/
+temp/
+
+# Env (garde seulement l'exemple)
+.env
+.env.*
+!.env.example
+
+# DB/ORM
+*.sqlite
+*.db
+sequelize.log
+
+# Éditeur / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Couverture
+coverage/
+
+# Fichiers d'upload / transcodage / caches
+uploads/
+storage/
+cache/
+scripts/public/vignettes/
+Transcoded/
+Media/
+Downloads/
+*.mp4
+*.mkv
+*.avi
+*.webm
+
+# Docker / PIDs éventuels
+docker-data/
+*.pid
